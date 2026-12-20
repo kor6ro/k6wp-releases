@@ -1,5 +1,19 @@
 # K6WP Release Notes
 
+## K6WP 0.3 Beta (`0.3.0-beta.1`)
+
+**Date:** 2026-12-20
+**Download:** https://github.com/kor6ro/k6wp-releases/releases/tag/v0.3.0-beta.1
+
+### Highlights
+
+- **New GPUI Studio**: replaced the legacy egui UI with a faster, modular GPUI interface featuring the reworked library grid, search/filter/sort toolbar, playlists, settings, and VRM inspector (**Scene**, **Motion**, **Look & FX**, **Interact**). Offloaded VRM IPC/disk mirroring to background workers and cut idle wakeups 4x with adaptive polling (`100 ms` active / `1000 ms` idle).
+- **VRM 1.0 live avatar wallpapers**: native D3D11 + HLSL anime rendering with Live2D / Cel / MToon style chips, 2.5D telephoto lens toggle, outline width control, post-FX, mipmaps, quality profiles (drop-before-reload to avoid memory spikes), formant-based 5-viseme lip-sync, SMTC/acoustic rhythm-reactive dance, spring-bone physics, AFK sleep/wake, and primed walk-in transitions.
+- **Single-binary dual-process (`k6wp.exe`)**: ships as one standalone executable (`k6wp.exe` launches Studio; `k6wp.exe --engine` launches the resident Engine) with embedded tray/taskbar icons (no loose `.ico` files) and clean Task Manager grouping (`K6WP` / `K6WP Studio` / `K6WP Engine`). Installer automatically cleans up retired `0.2` split binaries and loose icons on upgrade.
+- **Zero-flash transitions & stability**: cross-kind overlap handoff (`VRM <-> Video`, `VRM <-> Image`, `Video <-> Image`) keeps the outgoing wallpaper visible until Frame 1 of the incoming backend reveals; hidden-surface liveness fix, accurate engine error reporting, latest-wins fast-click coalescing, per-slot supersession epochs, interruptible exit walks, waitable flip-model swapchains (`SetMaximumFrameLatency(1)`), and atomic `last-frame.png` updates.
+
+---
+
 ## K6WP 0.2 Beta (`0.2.0-beta.1`)
 
 **Date:** 2026-12-05

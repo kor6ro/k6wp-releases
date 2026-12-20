@@ -1,3 +1,7 @@
+# 0.3.0-beta.1 (2026-12-20)
+dcf2453adf24d8ef2442754a29ec831ce4cd819f0fd0992b8eda6b91a1ba9a94  K6WP-native-0.3.0-beta.1-setup.exe
+390ab311e4ec7f134e83f22d25f0ffd5b7652566ff949168d56a4c1800101e7c  K6WP-native-0.3.0-beta.1.zip
+
 # 0.2.0-beta.1 (2026-12-05)
 0278f993a27c08d9ede1cbebad2b36bc9d7f13f1d6c897aa0bab442419785d26  K6WP-native-0.2.0-beta.1-setup.exe
 378708681d207679c33f9e437332d660415973cf34cd7884f66dec79a93a5c39  K6WP-native-0.2.0-beta.1.zip
